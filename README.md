@@ -1,7 +1,7 @@
-# E-Wallet Payment System — HCL Tech Hackathon
+# E-Wallet Payment System 
 
 Industry-standard Digital Wallet Payment System built with **Spring Boot 3.2**,
-fully aligned with the HCL Tech Hackathon specification (31-Jan-26).
+fully aligned industry standard.
 
 ---
 
@@ -20,7 +20,7 @@ fully aligned with the HCL Tech Hackathon specification (31-Jan-26).
 
 ---
 
-## HCL Spec Compliance Checklist
+## Spec Compliance Checklist
 
 | HCL Requirement                                                         | Implemented |
 |-------------------------------------------------------------------------|-------------|
@@ -93,7 +93,7 @@ src/main/java/com/ewallet/payment/
 
 ---
 
-## Payment Flow (HCL Business Workflow)
+## Payment Flow (Business Workflow)
 
 ```
 POST /api/v1/payments
